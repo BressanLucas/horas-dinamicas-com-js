@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+body {
+background-color: rgb(122, 122, 223);
+font:  normal 15pt Arial;
+}
+header{
+    font-size: 50px;
+    text-align: center;
+
+}
+footer {
+font-style: italic;
+text-align: center;
+
+}
+section {
+    background: rgba(3, 3, 3, 0.507);
+    border-radius: 16px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    color: rgb(226, 218, 218);
+    box-shadow: 5px 5px 16px rgba(0, 0, 0, 0.973);
+}
+img {
+    width: 150px;
+    border-radius: 50%;
+    height: 150px;
+}
+div{
+    text-align: center;
+    padding: 8px;
+    font-size: 25px;
+}
